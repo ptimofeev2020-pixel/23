@@ -61,3 +61,5 @@ python manage.py runserver
 
 Команда `python manage.py fill` удаляет существующие данные и загружает
 категории и продукты из фикстур `catalog/fixtures/`.
+"" 
+"* Pull Request ��� �஢�ન ����譥�� ������� 23" 
